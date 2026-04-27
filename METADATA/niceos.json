@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-attrs:python3-attrs:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/attrs@24.2.0",
+    "purl_rpm": "pkg:rpm/python3-attrs@24.2.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "attrs",
+      "version": "24.2.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c6461cf5187d65357f639ac0b6b080e792e06d79243cdadbbf18bda3b28e6f0a",
+  "metadata_format": 2,
+  "package_dir": "python3-attrs",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-attrs.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "attrs-24.2.0.tar.gz",
+        "gost12": "be789deb94d82567da6e7dba36b8461388c09096978e07c15001654b1e27cfa7",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "attrs-24.2.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/fc/0f/aafca9af9315aee06a89ffde799a10a582fe8de76c563ee80bbcdc08b3fb/attrs-24.2.0.tar.gz",
+        "sha256": "5cfb1b9148b5b086569baec03f20d7b6bf3bcacc9a42bebf87ffaaca362f6346",
+        "size": 792678,
+        "token": "https://files.pythonhosted.org/packages/fc/0f/aafca9af9315aee06a89ffde799a10a582fe8de76c563ee80bbcdc08b3fb/attrs-24.2.0.tar.gz",
+        "wanted": "attrs-24.2.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "24.2.0-1",
+    "gost12": "97ddd3536c1d223144c923eb4f3000d9f8b2249a9af145daddd1a71aec18389c",
+    "license": "MIT",
+    "name_tag": "python3-attrs",
+    "preprocessed_sha256": "5f47235b38fca7806bd4d54b53817b8ee19bb70ac09d9c57df5906bd2020d5f9",
+    "release": "1",
+    "sha256": "64d0b0fd2bb21eed2335abceebbd2a8194a09c5992fc8bbb4eed5fe2e0bd2509",
+    "summary": "Attributes without boilerplate",
+    "url": "https://pypi.python.org/pypi/attrs",
+    "version": "24.2.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}

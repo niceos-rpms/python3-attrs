@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/attrs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-attrs",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-attrs"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "24.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "64d0b0fd2bb21eed2335abceebbd2a8194a09c5992fc8bbb4eed5fe2e0bd2509"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c6461cf5187d65357f639ac0b6b080e792e06d79243cdadbbf18bda3b28e6f0a"
+        }
+      ],
+      "purl": "pkg:rpm/python3-attrs@24.2.0-1",
+      "type": "library",
+      "version": "24.2.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5cfb1b9148b5b086569baec03f20d7b6bf3bcacc9a42bebf87ffaaca362f6346"
+        }
+      ],
+      "name": "attrs-24.2.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/fc/0f/aafca9af9315aee06a89ffde799a10a582fe8de76c563ee80bbcdc08b3fb/attrs-24.2.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "attrs-24.2.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "attrs",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-attrs"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-attrs"
+        }
+      ],
+      "purl": "pkg:pypi/attrs@24.2.0",
+      "type": "library",
+      "version": "24.2.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/attrs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-attrs",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-attrs"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "24.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "64d0b0fd2bb21eed2335abceebbd2a8194a09c5992fc8bbb4eed5fe2e0bd2509"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c6461cf5187d65357f639ac0b6b080e792e06d79243cdadbbf18bda3b28e6f0a"
+        }
+      ],
+      "purl": "pkg:rpm/python3-attrs@24.2.0-1",
+      "type": "library",
+      "version": "24.2.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
